@@ -1,16 +1,54 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Sanghpriya 👋</h1>
+<h3 align="center">Investment Performance Analyst • Data Science Graduate Student • Finance + Analytics</h3>
 
-<!--
-**sanghpriyasalve12-prog/sanghpriyasalve12-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ⚙️ Finance & Analytics
+![Performance Attribution](https://img.shields.io/badge/Performance-Attribution-blue)
+![Portfolio Analytics](https://img.shields.io/badge/Portfolio-Analytics-green)
+![GIPS Reporting](https://img.shields.io/badge/GIPS-Standards-orange)
 
-Here are some ideas to get you started:
+### 💻 Tech Stack
+![Python](https://img.shields.io/badge/Python-Data_Science-yellow)
+![SQL](https://img.shields.io/badge/SQL-Analytics-blue)
+![Power BI](https://img.shields.io/badge/PowerBI-Dashboarding-yellow)
+![Tableau](https://img.shields.io/badge/Tableau-Visualization-orange)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 🧠 What I Work On
+
+📈 Portfolio performance & attribution modeling  
+📊 Financial data analytics & dashboarding  
+⚙️ Automating reporting workflows using Python  
+📉 Risk-adjusted return analysis  
+🌍 Multi-asset global portfolio exposure
+
+### 🌎 Global Portfolio Exposure
+US | EMEA | APAC Markets  
+Multi-Asset | ETF Composites | GIPS Reporting
+
+
+## 🚀 Featured Projects
+
+🔹 **Portfolio Performance Dashboard**  
+Analyzing portfolio returns, volatility, and Sharpe ratios using Python.
+
+🔹 **Investment Attribution Engine**  
+Breaking down allocation vs selection effects in portfolio returns.
+
+🔹 **Financial Reporting Automation**  
+Reducing manual reporting work using Python & Excel integration.
+
+🔹 **Risk Analytics Toolkit**  
+VaR, drawdowns, and correlation analysis for diversified portfolios.
+
+## 🌎 Market Exposure
+US | EMEA | APAC portfolios  
+Multi-asset & ETF composites
+
+
+## 🎯 Career Focus
+Investment Research | Portfolio Analytics | Buy-Side Data Strategy | Asset Management Analytics
+
+> “Good analysis explains the past. Great analysis improves investment decisions.”
+
+
+
